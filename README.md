@@ -1,78 +1,77 @@
-# Anthony Omudu
+# [Anthony Omudu]
 
-### Aspiring GRC Analyst | Cybersecurity Governance | Risk Management | Compliance
+### Governance, Risk and Compliance Specialist
+**Information Security Governance | Risk Management | Compliance Assurance**
 
-Welcome to my professional cybersecurity portfolio.
+[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/) · [Email](tzeeworld@yahoo.com)
 
-I am building practical skills in Governance, Risk, and Compliance (GRC), with a focus on cybersecurity risk assessment, security controls, information security frameworks, and compliance documentation.
 
-My goal is to help organizations understand and manage cybersecurity risk, evaluate the effectiveness of security controls, identify gaps, and support continuous improvement of their security posture. I use this portfolio to document hands-on projects, practical exercises, and professional deliverables.
+## Professional Summary
 
----
+I am a Governance, Risk and Compliance Specialist with two years of practical experience in cybersecurity operations. I specialize in information security governance, risk management and compliance assurance. My work focuses on translating security requirements into practical controls, assessing organizational risks and supporting evidence-based compliance with established security frameworks.
+
+## Core Competencies
+
+- Support enterprise security governance and maintain information security policies, standards and procedures.
+- Assess security practices against ISO/IEC 27001 and the NIST Cybersecurity Framework.
+- Identify, assess and document risks, recommend treatments and track remediation actions.
+- Map security requirements to controls and support control implementation and effectiveness reviews.
+- Conduct access reviews, collect audit evidence and maintain compliance documentation.
+- Support security awareness initiatives and incident documentation.
+
+## Selected Projects
+
+| Project | Key deliverables | Repository |
+|---|---|---|
+| Enterprise Security Governance | Governance responsibility matrix | [View project](https://github.com/YOUR-USERNAME/governance) |
+| ISO 27001 and NIST CSF Assessment | Control mapping and gap assessment | [View project](https://github.com/YOUR-USERNAME/frameworks) |
+| Information Security Policy Development | Policy, standard and procedure samples | [View project](https://github.com/YOUR-USERNAME/policies) |
+| Information Security Risk Management | Risk register, risk matrix and treatment plan | [View project](https://github.com/YOUR-USERNAME/risk-management) |
+| Security Control Implementation | Control implementation and evidence tracker | [View project](https://github.com/YOUR-USERNAME/controls) |
+| Access Reviews and Audit Readiness | Access review report and audit evidence checklist | [View project](https://github.com/YOUR-USERNAME/compliance) |
+| Security Awareness and Incident Documentation | Awareness materials and incident documentation | [View project](https://github.com/YOUR-USERNAME/awareness) |
+
+## Tools and Frameworks
+
+- ISO/IEC 27001
+- NIST 800-53 
+- NIST CSF 
+- Microsoft Excel
+
+## Operational Deliverables
+
+- Information security policies and procedures
+- Risk registers, risk matrices and treatment plans
+- Control mapping and gap assessment reports
+- Audit evidence and compliance trackers
+- Access review reports and security awareness materials
+
+## Professional Experience
+
+**[Actual job title] — [Organization]**  
+[Month Year] – [Month Year or Present]
+
+- [Describe a responsibility, the action you took and its outcome.]
+- [Describe a security project and your contribution.]
+- [Add a measurable result if supported by records.]
+
 
 ## Professional Focus
 
-- Cybersecurity governance and risk management
-- Risk identification, analysis, and treatment
-- Security controls assessment
-- Policies, standards, and procedures
-- Compliance monitoring and gap assessments
-- Third-party and vendor risk management
-- Audit readiness and evidence documentation
+- Risk-informed decisions,
+- control effectiveness and 
+- audit readiness.
 
-## Frameworks and Standards
+## Education and Certifications
 
-| Framework / Standard | Learning and application focus |
-|---|---|
-| NIST Cybersecurity Framework (CSF) 2.0 | Cybersecurity outcomes, risk management, and gap assessment |
-| ISO/IEC 27001 | Information Security Management Systems (ISMS) |
-| NIST SP 800-53 | Security and privacy controls |
-| SOC 2 | Trust Services Criteria and audit readiness |
+- [Degree or qualification — institution]
+- [Relevant certification, if earned]
 
-## Tools and Technical Skills
+## Connect With Me
 
-- **GitHub:** Version control and project documentation
-- **Markdown:** Clear, structured technical documentation
-- **Microsoft Excel:** Risk registers, tracking, and assessment worksheets
-- **Microsoft Word:** Policies, procedures, and reports
-- **Framework research:** Working with publicly available NIST and ISO guidance
-
-*These are tools and skills I am developing and applying through portfolio exercises.*
-
-## GRC Portfolio
-
-I am building practical examples that demonstrate how GRC concepts are applied. Each project will include its scope, methodology, findings, and recommended actions where applicable.
-
-| Project | Status |
-|---|---|
-| Enterprise Cybersecurity Risk Assessment | Planned |
-| Cybersecurity Risk Register and Risk Treatment Plan | Planned |
-| NIST CSF 2.0 Gap Assessment | Planned |
-| ISO/IEC 27001 Control Assessment | Planned |
-| SOC 2 Audit Readiness Exercise | Planned |
-| Third-Party Risk Assessment | Planned |
-
-Visit my repositories: [github.com/luvtzee](https://github.com/luvtzee)
-
-## My GRC Approach
-
-1. Understand the organization, its business objectives, and critical assets.
-2. Identify relevant threats, vulnerabilities, and risks.
-3. Evaluate likelihood and business impact.
-4. Review relevant security controls and evidence.
-5. Identify gaps and prioritize improvement opportunities.
-6. Recommend risk treatment actions and document outcomes.
-
-## Professional Development
-
-I am continuously strengthening my knowledge through hands-on exercises, framework study, risk assessment practice, and clear documentation of project work.
-
-## Connect
-
-- **GitHub:** [github.com/luvtzee](https://github.com/luvtzee)
-
-I welcome opportunities to connect with GRC and cybersecurity professionals, learn from the community, and receive constructive feedback on my work.
+- [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/)
+- [Email] (tzeeworld@yahoo.com)
 
 ---
 
-*Understanding risk. Supporting compliance. Improving security.*
+*Portfolio evidence is published only with authorization. Sensitive data, credentials and confidential infrastructure details are excluded. Lab and simulated projects are identified as such in their respective repositories.*
