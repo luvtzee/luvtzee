@@ -3,7 +3,7 @@
 ### Governance, Risk and Compliance Specialist
 **Information Security Governance | Risk Management | Compliance Assurance**
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/) · [Email](tzeeworld@yahoo.com)
+[LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/) · [Email](tzeeworld@yahoo.com)
 
 
 ## Professional Summary
@@ -23,13 +23,13 @@ I am a Governance, Risk and Compliance Specialist with two years of practical ex
 
 | Project | Key deliverables | Repository |
 |---|---|---|
-| Enterprise Security Governance | Governance responsibility matrix | [View project](https://github.com/YOUR-USERNAME/governance) |
-| ISO 27001 and NIST CSF Assessment | Control mapping and gap assessment | [View project](https://github.com/YOUR-USERNAME/frameworks) |
-| Information Security Policy Development | Policy, standard and procedure samples | [View project](https://github.com/YOUR-USERNAME/policies) |
-| Information Security Risk Management | Risk register, risk matrix and treatment plan | [View project](https://github.com/YOUR-USERNAME/risk-management) |
-| Security Control Implementation | Control implementation and evidence tracker | [View project](https://github.com/YOUR-USERNAME/controls) |
-| Access Reviews and Audit Readiness | Access review report and audit evidence checklist | [View project](https://github.com/YOUR-USERNAME/compliance) |
-| Security Awareness and Incident Documentation | Awareness materials and incident documentation | [View project](https://github.com/YOUR-USERNAME/awareness) |
+| Enterprise Security Governance | Governance responsibility matrix | [View project](https://github.com/luvtzee/governance) |
+| ISO 27001 and NIST CSF Assessment | Control mapping and gap assessment | [View project](https://github.com/luvtzee/frameworks) |
+| Information Security Policy Development | Policy, standard and procedure samples | [View project](https://github.com/luvtzee/policies) |
+| Information Security Risk Management | Risk register, risk matrix and treatment plan | [View project](https://github.com/luvtzee/risk-management) |
+| Security Control Implementation | Control implementation and evidence tracker | [View project](https://github.com/luvtzee/controls) |
+| Access Reviews and Audit Readiness | Access review report and audit evidence checklist | [View project](https://github.com/luvtzee/compliance) |
+| Security Awareness and Incident Documentation | Awareness materials and incident documentation | [View project](https://github.com/luvtzee) |
 
 ## Tools and Frameworks
 
@@ -69,7 +69,7 @@ I am a Governance, Risk and Compliance Specialist with two years of practical ex
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/)
+- [LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/)
 - [Email] (tzeeworld@yahoo.com)
 
 ---
