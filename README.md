@@ -64,10 +64,9 @@ I am a Governance, Risk and Compliance Specialist with two years of practical ex
 
 ## Education and Certifications
 
-- [Degree or qualification — institution]
-- [Relevant certification, if earned]
+- Bsc Banking and Finance- University of Benin, Nigeria
 
-## Connect With Me
+  ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/)
 - [Email] (tzeeworld@yahoo.com)
