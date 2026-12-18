@@ -1,0 +1,10 @@
+event_id,identity,entitlement,before,target,action
+JML-101,NS-1001,SOC-Reader,Absent,Present,Add
+JML-101,NS-1001,Employee-Mail,Absent,Present,Add
+JML-102,NS-1002,Invoice-Read,Present,Present,Retain
+JML-102,NS-1002,Payment-Approve,Present,Absent,Remove
+JML-102,NS-1002,Financial-Report-Read,Absent,Present,Add
+JML-103,NS-1003,Helpdesk-Operator,Present,Absent,Remove
+JML-103,NS-1003,Employee-Mail,Present,Absent,Remove access
+JML-103,NS-1003,Interactive-Signin,Enabled,Disabled,Block
+JML-104,NS-1007,SOC-Reader,Present,Present,Hold pending approval

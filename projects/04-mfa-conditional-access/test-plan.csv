@@ -1,0 +1,7 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+MFA-01,Report-only review,Policy evaluated without enforcement,,Not run,
+MFA-02,Valid required authentication,Access permitted subject to all policies,,Not run,
+MFA-03,Missing required authentication,Challenge or denial,,Not run,
+MFA-04,Out-of-scope user,No enforcement from pilot policy,,Not run,
+MFA-05,Emergency access test,Recovery access remains available,,Not run,
+MFA-06,Rollback exercise,Pre-change policy restored for pilot,,Not run,

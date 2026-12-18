@@ -1,0 +1,29 @@
+// Query A — unsuccessful interactive sign-in events by identity and IP.
+// Execute independently. Scope and thresholds are illustrative.
+SigninLogs
+| where TimeGenerated >= ago(24h)
+| where tostring(ResultType) != "0"
+| summarize Failures = count(), FirstFailure = min(TimeGenerated),
+    LastFailure = max(TimeGenerated) by UserPrincipalName, IPAddress,
+    Window = bin(TimeGenerated, 15m)
+| where Failures >= 5
+| order by Failures desc
+
+// Query B — failure cluster with a strictly later success in the same bin.
+// Execute independently of Query A. A fixed bin may miss cross-boundary sequences.
+let Events = SigninLogs
+| where TimeGenerated >= ago(24h)
+| project TimeGenerated, UserPrincipalName, IPAddress,
+    Result = tostring(ResultType), Window = bin(TimeGenerated, 15m);
+let FailureClusters = Events
+| where Result != "0"
+| summarize Failures = count(), LastFailure = max(TimeGenerated)
+    by UserPrincipalName, IPAddress, Window
+| where Failures >= 5;
+Events
+| where Result == "0"
+| join kind=inner FailureClusters on UserPrincipalName, IPAddress, Window
+| where TimeGenerated > LastFailure
+| summarize FirstLaterSuccess = min(TimeGenerated)
+    by UserPrincipalName, IPAddress, Window, Failures, LastFailure
+| order by FirstLaterSuccess desc

@@ -1,0 +1,7 @@
+case_id,policy,target_user,mode,condition,expected
+CA-01,CA-101,Pilot employee,Report-only,Valid sign-in without policy MFA,Report-only evaluation and no enforcement by this policy
+CA-02,CA-101,Pilot employee,On,Required MFA satisfied,Allowed if other applicable controls pass
+CA-03,CA-101,Pilot employee,On,Required MFA not satisfied,Challenge or denial
+CA-04,CA-101,Non-pilot account,On,Outside target group,Not applied by this policy
+CA-05,CA-102,Pilot administrator,On,Approved authentication strength satisfied,Allowed if other controls pass
+CA-06,CA-102,Emergency account,On,Documented exclusion,Policy not applied and independent recovery test required

@@ -1,0 +1,7 @@
+ticket,request_type,scenario,priority,approval_status,next_action,state
+IAM-1001,Joiner,SOC Analyst access,Standard,Approved (fictional),Validate identity and provision only approved role,Not executed
+JML-102,Mover,AP to Financial Reporting,Standard,Approved (fictional),Remove payment approval and verify effective access,Not executed
+CHG-4101,MFA,Pilot Conditional Access,Standard,Pending,Review report-only results and recovery safeguards,Planned
+REM-501,Access Review,Stale payment approval,High,Owner removal decision (fictional),Authorize removal and verify,Planned
+INC-6101,Incident,Sign-in cluster followed by success,Medium,Not applicable,Correlate indicators and escalate if warranted,Simulated triage
+PAM-7101,Privileged Access,Time-limited support role,Standard,Approved (fictional),Verify eligible role and activate in lab,Not executed

@@ -1,0 +1,5 @@
+identity,role,scope,assignment_type,business_reason,review_decision
+NS-ADM-01,Helpdesk Administrator,Approved lab scope,Eligible,Password reset support,Retain pending owner approval
+NS-ADM-02,Global Reader,Lab tenant,Eligible,Audit inspection,Retain pending owner approval
+NS-ADM-03,Global Administrator,Lab tenant,Standing,Legacy assignment,Review and remove if unauthorized
+NS-EMERGENCY-01,Emergency administrative access,Lab tenant,Emergency,Recovery only,Independent recovery plan and monitoring

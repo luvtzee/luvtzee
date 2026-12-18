@@ -1,0 +1,15 @@
+TimeGenerated,UserPrincipalName,IPAddress,ResultType
+2026-03-06T10:01:00Z,jordan.riley@example.invalid,192.0.2.10,50126
+2026-03-06T10:03:00Z,jordan.riley@example.invalid,192.0.2.10,50126
+2026-03-06T10:04:00Z,jordan.riley@example.invalid,192.0.2.10,50126
+2026-03-06T10:06:00Z,jordan.riley@example.invalid,192.0.2.10,50126
+2026-03-06T10:08:00Z,jordan.riley@example.invalid,192.0.2.10,50126
+2026-03-06T10:10:00Z,jordan.riley@example.invalid,192.0.2.10,0
+2026-03-06T10:00:00Z,avery.reed@example.invalid,198.51.100.20,0
+2026-03-06T10:01:00Z,avery.reed@example.invalid,198.51.100.20,50126
+2026-03-06T10:02:00Z,avery.reed@example.invalid,198.51.100.20,50126
+2026-03-06T10:03:00Z,avery.reed@example.invalid,198.51.100.20,50126
+2026-03-06T10:04:00Z,avery.reed@example.invalid,198.51.100.20,50126
+2026-03-06T10:05:00Z,avery.reed@example.invalid,198.51.100.20,50126
+2026-03-06T10:02:00Z,casey.park@example.invalid,203.0.113.5,50126
+2026-03-06T10:04:00Z,casey.park@example.invalid,203.0.113.5,0

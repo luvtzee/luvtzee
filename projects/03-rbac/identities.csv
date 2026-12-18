@@ -1,0 +1,11 @@
+identity,role,entitlement
+NS-1001,SOC Analyst,Employee-Mail
+NS-1002,Financial Reporting,Invoice-Read
+NS-1002,Financial Reporting,Financial-Report-Read
+NS-1002,Financial Reporting,Payment-Approve
+NS-1004,AP Analyst,Invoice-Read
+NS-1004,AP Analyst,Invoice-Create
+NS-1004,AP Analyst,Payment-Approve
+NS-1005,Help Desk,Helpdesk-Operator
+NS-1005,Help Desk,Employee-Mail
+NS-1005,Help Desk,Global-Administrator

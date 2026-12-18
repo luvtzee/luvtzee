@@ -1,0 +1,6 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+SI-01,Synthetic sample,Two failure clusters and one later success,Two clusters and one later success,Pass,Offline verification
+SI-02,Success before failures,No later-success signal,Earlier success not flagged,Pass,Offline verification
+SI-03,Split bin boundary,No cluster under fixed-bin method,No cluster across boundary,Pass,Offline verification
+SI-04,Equal timestamps,Not counted as later,Equal timestamp not flagged,Pass,Offline verification
+SI-05,Authorized Sentinel test,Validate query schema and actual output,,Not run,

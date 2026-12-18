@@ -1,0 +1,7 @@
+application,requested_access,approval_owner,assignment_method,expected_validation
+Microsoft Entra ID,SOC-Reader group,SOC Manager,Group membership,No directory admin role
+Microsoft 365,Standard mailbox,IT Service Owner,Approved license and account,Mailbox accessible
+Microsoft Defender,Security monitoring read-only,Defender Owner,App-specific RBAC,Read alerts and cannot change policy
+Qualys,Approved vulnerability viewing role,Qualys Owner,Application user invitation,Can view assigned scope only
+Zoho Mail (alternative mail lab),Standard user mailbox,Mail Owner,Application provisioning,Can access own mailbox
+Action1,Approved read-only role if supported,Endpoint Owner,Application role,No endpoint changes permitted

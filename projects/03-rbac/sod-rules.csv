@@ -1,0 +1,2 @@
+rule_id,left,right
+SOD-01,Invoice-Create,Payment-Approve

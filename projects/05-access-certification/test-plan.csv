@@ -1,0 +1,6 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+REV-01,All assignments represented,6 reconciled review rows,,Not run,
+REV-02,Decision calculation,4 of 6 final decisions,,Not run,
+REV-03,Missing response,Escalated and not implicitly approved,,Not run,
+REV-04,Removal required,Ticket created and evidence required,,Not run,
+REV-05,Exception expiry,Reapproval or removal decision due at expiry,,Not run,

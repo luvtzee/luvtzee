@@ -1,0 +1,6 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+RBAC-01,Fixture audit,Five exact findings,Five exact findings returned,Pass,Offline verification
+RBAC-02,Unknown job role,Unknown role flag,Unknown role flagged,Pass,Offline verification
+RBAC-03,Empty entitlement,Missing permission flagged,Missing X reported,Pass,Offline verification
+RBAC-04,Conflicting role rows,Reject inconsistent export,ValueError raised,Pass,Offline verification
+RBAC-05,Authorized remediation,Zero unexplained differences after re-export,,Not run,

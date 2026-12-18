@@ -1,0 +1,5 @@
+ticket_id,review_id,action,owner,target_utc,status,verification_evidence
+REM-501,REV-003,Remove stale Payment-Approve,IAM Operator,2026-03-10T17:00:00Z,Planned,
+REM-502,REV-004,Escalate privileged-access justification,Security Owner,2026-03-09T17:00:00Z,Pending decision,
+REM-503,REV-006,Confirm ownership and entitlement,Application Owner,2026-03-10T17:00:00Z,Pending decision,
+REM-504,REV-005,Reassess time-limited exception,Finance Owner,2026-03-31T17:00:00Z,Scheduled,

@@ -1,0 +1,7 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+PROV-01,Approved record,Account and exact groups created,,Not run,
+PROV-02,Missing approval,No assignment and escalation,,Not run,
+PROV-03,Read-only operation,Permitted,,Not run,
+PROV-04,Admin operation,Denied,,Not run,
+PROV-05,MFA policy verification,Enrollment or compliant authentication confirmed,,Not run,
+PROV-06,App activation failure,Ticket remains pending and owner notified,,Not run,

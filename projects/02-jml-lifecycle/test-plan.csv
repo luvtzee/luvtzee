@@ -1,0 +1,6 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+JML-01,New hire,Exact approved standard group memberships,,Not run,
+JML-02,Role transfer,Prior payment approval revoked and report read added,,Not run,
+JML-03,Termination,Sign-in blocked and all active access reconciled,,Not run,
+JML-04,Unapproved transfer,No change and escalation,,Not run,
+JML-05,Downstream deprovision failure,Open exception with owner and deadline,,Not run,

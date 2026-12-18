@@ -1,0 +1,5 @@
+event_id,employee_id,event_type,effective_utc,from_role,to_role,approval
+JML-101,NS-1001,JOINER,2026-01-12T14:00:00Z,,SOC Analyst,Approved
+JML-102,NS-1002,MOVER,2026-02-02T14:00:00Z,AP Analyst,Financial Reporting,Approved
+JML-103,NS-1003,LEAVER,2026-02-06T22:00:00Z,Help Desk,,Approved
+JML-104,NS-1007,MOVER,2026-02-06T14:00:00Z,SOC Analyst,Help Desk,Pending

@@ -1,0 +1,11 @@
+role,entitlement
+AP Analyst,Invoice-Read
+AP Analyst,Invoice-Create
+Payment Approver,Invoice-Read
+Payment Approver,Payment-Approve
+Financial Reporting,Invoice-Read
+Financial Reporting,Financial-Report-Read
+SOC Analyst,SOC-Reader
+SOC Analyst,Employee-Mail
+Help Desk,Helpdesk-Operator
+Help Desk,Employee-Mail

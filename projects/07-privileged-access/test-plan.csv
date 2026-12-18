@@ -1,0 +1,7 @@
+test_id,scenario,expected_outcome,observed_outcome,status,evidence_id
+PIM-01,Unapproved activation,Denied or remains awaiting approval,,Not run,
+PIM-02,Approved scoped role,Authorized lab action allowed during activation,,Not run,
+PIM-03,Out-of-scope admin action,Denied,,Not run,
+PIM-04,Activation expiry,Privileged action no longer permitted after verification,,Not run,
+PIM-05,Stale assignment review,Owner decision and documented remediation,,Not run,
+PIM-06,Emergency access drill,Independent approved recovery route verified,,Not run,
