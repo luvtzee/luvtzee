@@ -1,26 +1,58 @@
 # Anthony Omudu
 
-**Identity and Access Management (IAM) Analyst | Access Governance | Cybersecurity Risk & Compliance**
+**Identity & Access Management (IAM) Analyst | Identity Security | Access Governance**
 
-Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/) · [Email](mailto:tzeeworld@yahoo.com)
+Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/)
 
-I bring two years of cybersecurity operations experience to identity and access management. I conduct user access reviews, collect audit evidence, and track remediation. My focus is making sure each permission has a clear business purpose, especially when someone changes roles.
+## Professional Profile
 
-## How I approach access reviews
+Focused on securing enterprise identities, managing access throughout the employee lifecycle, and enforcing least privilege. My technical portfolio covers account administration, authentication, access governance, identity security monitoring and audit documentation through practical labs and simulated enterprise workflows.
 
-Consider an employee who moves from accounts payable to financial reporting. They still need to view invoices, but should they retain payment approval rights?
+## Core IAM Competencies
 
-| Review step | What I would check |
+| Domain | Technical focus |
 | --- | --- |
-| Compare roles | Compare current permissions with the new role’s requirements, including access inherited through groups. |
-| Apply least privilege | Confirm the need for read access with the business owner and flag payment approval rights for removal if no longer required. |
-| Document the decision | Record the reviewer, rationale, date, and any approved exception with its expiration date. |
-| Verify the change | Check the effective permissions after remediation and retain evidence for the next audit. |
+| Identity lifecycle | Joiner, Mover, Leaver (JML); provisioning and deprovisioning |
+| Access management | RBAC, security groups, entitlement management, least privilege |
+| Authentication | MFA, SSO, Conditional Access, troubleshooting |
+| Access governance | Access reviews, certification, segregation of duties |
+| Privileged access | PAM concepts and administrative role governance |
+| Security operations | Identity monitoring, access requests, incident documentation |
 
-## Governance and risk
+## Technical Environment
 
-I map security requirements to controls, assess gaps, and maintain risk registers and treatment plans. I work with ISO/IEC 27001, NIST CSF, NIST SP 800-53, and Microsoft Excel.
+Microsoft Entra ID · Microsoft 365 · Microsoft Sentinel · Microsoft Defender · Qualys · Zoho Mail · Action1
 
-[Cybersecurity risk assessment](https://github.com/luvtzee/grc-risk-assessment) · Portfolio repository
+## IAM Portfolio
 
-**Education** · BSc in Banking and Finance, University of Benin, Nigeria
+Project roadmap — links will be added as documented implementations are published.
+
+| Project | Deliverables |
+| --- | --- |
+| Enterprise user provisioning | Access approvals, account configuration, verification |
+| JML lifecycle management | Onboarding, role transitions, offboarding |
+| RBAC implementation | Access matrix and least-privilege validation |
+| MFA and Conditional Access | Policy configuration and test cases |
+| User access certification | Entitlement review and remediation evidence |
+| Identity security monitoring | Sign-in analysis and investigation documentation |
+| Privileged access management | Administrative role review and access controls |
+
+## Access Governance in Practice
+
+When an employee moves from accounts payable to financial reporting, compare existing permissions with the new role, validate access with the business owner, remove unnecessary payment approval rights, verify effective permissions, and document the decision for audit.
+
+## Governance & Compliance
+
+NIST CSF · NIST SP 800-53 · ISO/IEC 27001 · Risk assessment and control mapping
+
+[Cybersecurity risk assessment portfolio](https://github.com/luvtzee/grc-risk-assessment)
+
+## Education
+
+BSc in Banking and Finance — University of Benin, Nigeria
+
+---
+
+Open to IAM Analyst, Identity Security Analyst and Access Governance opportunities.
+
+Portfolio evidence uses authorized or simulated environments and excludes sensitive information.
