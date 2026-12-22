@@ -4,7 +4,20 @@
 
 Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/anthony-omudu-20b80917b/) · [Technical portfolio](https://github.com/luvtzee/luvtzee/tree/main/projects)
 
-I focus on how organizations grant, review, and remove access as employees join, change roles, or leave. My seven IAM case studies use simulated enterprise scenarios to show how I check permissions against approved roles, investigate sign-in activity, and document access decisions for review.
+## About me
+
+I am an Identity and Access Management (IAM) Analyst focused on identity lifecycle management, access governance and secure access administration. My hands-on practice and simulated enterprise projects cover:
+
+- **Identity lifecycle (JML):** User provisioning, access modification and deprovisioning.
+- **Access control:** RBAC, least privilege, group membership and separation of duties.
+- **Identity governance:** Access reviews, entitlement management and audit documentation.
+- **Authentication:** MFA, SSO and Conditional Access concepts.
+- **Access operations:** Approval validation, ticket resolution and access registers.
+- **Compliance:** IAM control mapping to ISO/IEC 27001 and NIST CSF.
+
+My technical exposure includes Microsoft Entra ID, Microsoft Sentinel, Microsoft Defender, Qualys, Action1 and Zoho Mail. I am developing PowerShell skills for Active Directory identity lifecycle automation.
+
+I focus on reducing identity-related risks and supporting collaboration across HR, IT, SOC and GRC teams to ensure the right individuals have the right access at the right time.
 
 **Open to roles in IAM analysis, identity security, and access governance.**
 
