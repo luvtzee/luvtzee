@@ -34,6 +34,7 @@ Two projects include Python tests you can run offline. The role-based access con
 | [Access Reviews & Certification](https://github.com/luvtzee/luvtzee/tree/main/projects/05-access-certification) | Campaign decisions, certification metrics and remediation tracking | Synthetic data |
 | [Microsoft Sentinel Identity Monitoring](https://github.com/luvtzee/luvtzee/tree/main/projects/06-sentinel-monitoring) | KQL detection logic, Python sign-in analysis and investigation report | 3/3 offline tests passed |
 | [Privileged Access Management & PIM](https://github.com/luvtzee/luvtzee/tree/main/projects/07-privileged-access) | Privileged role governance, just-in-time activation and review controls | Lab design |
+| Cybersecurity Control Mapping | NIST CSF 2.0, ISO 27001:2022, NIST 800-53, CIS Controls v8 | [View Project](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) |
 
 [View all case studies, reproducibility instructions and IAM ticket templates](https://github.com/luvtzee/luvtzee/tree/main/projects)
 
