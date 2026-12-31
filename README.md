@@ -28,12 +28,7 @@ Two projects include Python tests you can run offline. The role-based access con
 | Project | Deliverable | Evidence |
 |---|---|---|
 | [Enterprise User Provisioning](https://github.com/luvtzee/luvtzee/tree/main/projects/01-user-provisioning) | Access approvals, application role matrix, ticket resolution and implementation runbook | Lab design |
-| [Joiner, Mover, Leaver (JML)](https://github.com/luvtzee/luvtzee/tree/main/projects/02-jml-lifecycle) | HR event reconciliation, permission changes and lifecycle controls | Lab design |
-| [RBAC & Least Privilege](https://github.com/luvtzee/luvtzee/tree/main/projects/03-rbac) | Python entitlement audit, role mapping and separation-of-duties checks | 4/4 offline tests passed |
-| [MFA & Conditional Access](https://github.com/luvtzee/luvtzee/tree/main/projects/04-mfa-conditional-access) | Pilot policy design, authentication cases, rollout and rollback | Lab design |
-| [Access Reviews & Certification](https://github.com/luvtzee/luvtzee/tree/main/projects/05-access-certification) | Campaign decisions, certification metrics and remediation tracking | Synthetic data |
-| [Microsoft Sentinel Identity Monitoring](https://github.com/luvtzee/luvtzee/tree/main/projects/06-sentinel-monitoring) | KQL detection logic, Python sign-in analysis and investigation report | 3/3 offline tests passed |
-| [Privileged Access Management & PIM](https://github.com/luvtzee/luvtzee/tree/main/projects/07-privileged-access) | Privileged role governance, just-in-time activation and review controls | Lab design |
+\
 | Cybersecurity Control Mapping | NIST CSF 2.0, ISO 27001:2022, NIST 800-53, CIS Controls v8 | [View Project](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) |
 
 [View all case studies, reproducibility instructions and IAM ticket templates](https://github.com/luvtzee/luvtzee/tree/main/projects)
