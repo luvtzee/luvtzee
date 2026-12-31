@@ -21,9 +21,7 @@ I focus on reducing identity-related risks and supporting collaboration across H
 
 **Open to roles in IAM analysis, identity security, and access governance.**
 
-## Featured IAM projects
-
-Two projects include Python tests you can run offline. The role-based access control (RBAC) audit checks for conflicting permissions. The Microsoft Sentinel project pairs sign-in analysis with detection queries written in Kusto Query Language (KQL).
+project
 
 | Project | Deliverable | Evidence |
 |---|---|---|
