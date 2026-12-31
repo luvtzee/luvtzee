@@ -27,8 +27,6 @@ Two projects include Python tests you can run offline. The role-based access con
 
 | Project | Deliverable | Evidence |
 |---|---|---|
-| [Enterprise User Provisioning](https://github.com/luvtzee/luvtzee/tree/main/projects/01-user-provisioning) | Access approvals, application role matrix, ticket resolution and implementation runbook | Lab design |
-\
 | Cybersecurity Control Mapping | NIST CSF 2.0, ISO 27001:2022, NIST 800-53, CIS Controls v8 | [View Project](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) |
 
 [View all case studies, reproducibility instructions and IAM ticket templates](https://github.com/luvtzee/luvtzee/tree/main/projects)
