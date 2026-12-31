@@ -26,7 +26,7 @@ I focus on reducing identity-related risks and supporting collaboration across H
 | Project | Deliverable | Evidence |
 |---|---|---|
 | [Enterprise Identity Provisioning and Employee Onboarding](https://github.com/luvtzee/Identity-Provisioning-and-Employee-Onboarding) | Employee onboarding, identity provisioning, role-based access and access validation | [View Project](https://github.com/luvtzee/Identity-Provisioning-and-Employee-Onboarding) |
-| Cybersecurity Control Mapping | NIST CSF 2.0, ISO 27001:2022, NIST 800-53, CIS Controls v8 | [View Project](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) |
+| [Cybersecurity Control Mapping](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) | NIST CSF 2.0, ISO 27001:2022, NIST 800-53, CIS Controls v8 | [View Project](https://github.com/luvtzee/Unified-Cybersecurity-Control-Mapping-Framework) |
 
 [View all case studies, reproducibility instructions and IAM ticket templates](https://github.com/luvtzee/luvtzee/tree/main/projects)
 
